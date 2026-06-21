@@ -53,15 +53,7 @@ function Dashboard() {
       setReferrals(data.data.referrals)
       setServiceSummary(data.data.serviceSummary)
 
-    // output of metrics from API 
-      console.log('Metrics:', data.data.metrics)
-
-      // output of referrals from API
-      console.log('First Referral:', data.data.referrals[0])
-
-      // output of summary data
-      console.log(data.data.serviceSummary)
-
+    
     }
 
     getReferrals()

@@ -33,10 +33,7 @@ function Login() {
   }
   const response = await fetch(url,options)
   const data = await response.json()
-  console.log('Status:', response.status)
-  console.log('Response:', data)
-  console.log('Sending:', userDetails)
-
+  
   if (response.ok) {
     const token = data.data.token 
     Cookies.set('jwt_token',token)
