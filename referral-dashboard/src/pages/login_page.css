@@ -1,0 +1,157 @@
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #081428,
+    #1e3a5f,
+    #312e81
+  );
+}
+
+.login-card {
+  width: 420px;
+
+  padding: 40px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  border-radius: 20px;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.login-title {
+  color: white;
+  text-align: center;
+  
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.login-input {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 18px;
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+
+  outline: none;
+}
+
+.login-input::placeholder {
+  color: #94a3b8;
+}
+
+.login-input:focus {
+  border-color: #3b82f6;
+}
+
+.login-btn {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+.login-btn:hover {
+  transform: translateY(-2px);
+  background: #1d4ed8;
+}
+
+.login-logo{
+  width:70px;
+  height:70px;
+  margin:0 auto 20px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#2563eb,#3b82f6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:24px;
+  font-weight:700;
+  box-shadow:0 10px 25px rgba(37,99,235,.4);
+}
+
+.login-card button{
+  transition:0.3s;
+}
+
+.login-card button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 25px rgba(37,99,235,.4);
+}
+
+.input-group{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:12px;
+  padding:0 15px;
+  margin-bottom:20px;
+  color:#94a3b8;
+}
+
+.input-group input{
+  border:none;
+  background:none;
+  flex:1;
+}
+
+.login-footer{
+  margin-top:20px;
+  color:#94a3b8;
+  font-size:14px;
+  text-align:center;
+}
+.login-card{
+  animation:slideUp .6s ease;
+}
+
+@keyframes slideUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
